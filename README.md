@@ -17,7 +17,7 @@ Once installed, tell Claude:
 
 …and CodeYam opens in your browser, ready to build.
 
-**Version:** 0.1.25 &nbsp;•&nbsp; **Platforms:** macOS (Apple Silicon + Intel), Windows, Linux
+**Version:** 0.1.27 &nbsp;•&nbsp; **Platforms:** macOS (Apple Silicon + Intel), Windows, Linux
 
 ---
 
@@ -79,7 +79,7 @@ tools are read-only; `create_plan` writes a plan file into a project's
 
 ### Download
 
-**[⬇ Download codeyam-editor.mcpb](https://github.com/codeyam-ai/codeyam-editor-mcpb/releases/latest/download/codeyam-editor.mcpb)** (168 MB)
+**[⬇ Download codeyam-editor.mcpb](https://github.com/codeyam-ai/codeyam-editor-mcpb/releases/latest/download/codeyam-editor.mcpb)** (172 MB)
 
 The bundle is self-contained — it ships a complete CodeYam editor for each
 platform, so there is nothing else to install and no network access needed to
@@ -100,10 +100,10 @@ shasum -a 256 codeyam-editor.mcpb
 Get-FileHash .\codeyam-editor.mcpb -Algorithm SHA256
 ```
 
-Expected SHA-256 for v0.1.25:
+Expected SHA-256 for v0.1.27:
 
 ```
-60fc62d68612ad77b3b3f6b72ab5af76c8268bfef3d71e933671e44ca1c7c79c
+9fbf5d11ed49b781c368e22fce4d2f943c1aa974018d944aff75276ba1f11d71
 ```
 
 </details>
